@@ -1,6 +1,6 @@
 module github.com/eddiefisher/anime
 
-go 1.19
+go 1.25.0
 
 require github.com/rivo/tview v0.0.0-20230104153304-892d1a2eb0da
 
@@ -12,5 +12,5 @@ require (
 	github.com/rivo/uniseg v0.4.3 // indirect
 	golang.org/x/sys v0.4.0 // indirect
 	golang.org/x/term v0.4.0 // indirect
-	golang.org/x/text v0.6.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
